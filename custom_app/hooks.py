@@ -5,6 +5,15 @@ app_description = "Api fecthing and delteting"
 app_email = "azhar@gmail.com"
 app_license = "mit"
 
+
+fixtures = [
+    "Client Script",
+    "Server Script",
+    "Custom Field",
+    "Property Setter",
+    "Workspace",
+    "Report"
+]
 # Apps
 # ------------------
 
@@ -247,3 +256,4 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+app_include_js = "/assets/custom_app/js/report_delete.js"
